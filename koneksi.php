@@ -3,10 +3,10 @@
 $host ="localhost";
 $user = "root";
 $pasword ="";
-$database = "ahamdnafisah_alsidiq";
+$database = "tugas";
 
-$conn = mysqli_connect($host,$user,$pasword,$database)
+$conn = mysqli_connect($host,$user,$pasword,$database);
 
-if (!$conn) {
+ if (!$conn) {
     die("koneksi database gagal:". mysqli_connect_error());
-}
+};
